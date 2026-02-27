@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Vision AI</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/ImageRecognitionApp.styles.css" asp-append-version="true" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body style="font-family:'Inter',sans-serif;background:#0f1117;color:#e2e8f0;min-height:100vh">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-dark mb-4" style="background:linear-gradient(135deg,#1a1f2e 0%,#16213e 100%);border-bottom:1px solid #2d3748;">
+            <div class="container">
+                <a class="navbar-brand fw-bold" asp-area="" asp-page="/Index" style="font-size:1.2rem;letter-spacing:-.5px">
+                    <span style="color:#7c3aed">&#9670;</span>&nbsp;Vision AI
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-page="/Index" style="color:#a0aec0">Analyzer</a>
+                        </li>
+                    </ul>
+                    <span style="color:#4a5568;font-size:.8rem">Powered by GPT-4o&nbsp;mini</span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer style="border-top:1px solid #2d3748;padding:1rem 0;margin-top:3rem">
+        <div class="container text-center" style="color:#4a5568;font-size:.8rem">
+            &copy; 2026 Vision AI &mdash; Image recognition powered by OpenAI GPT-4o mini
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

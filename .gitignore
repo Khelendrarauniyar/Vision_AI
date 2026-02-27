@@ -1,0 +1,26 @@
+## .NET / ASP.NET Core
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Visual Studio
+.vs/
+*.vsp
+*.vspx
+
+## Rider
+.idea/
+
+## User Secrets & sensitive config
+secrets.json
+
+## Publish output
+publish/
+out/
+
+## OS
+Thumbs.db
+.DS_Store
